@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Date?</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin-top: 100px;
+            background: #fff0f5;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        #yes {
+            background: pink;
+        }
+
+        #no {
+            background: lavender;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+
+    <img src="https://placekitten.com/200/200" width="150">
+    <h2>🌸 Benimle yemeğe çıkar mısın? 🌸</h2>
+
+    <button id="evet" onclick="alert('Yay! ❤️')">EVET</button>
+    <button id="hayır">HAYIR</button>
+
+    <script>
+        const noBtn = document.getElementById("hayır");
+
+        noBtn.addEventListener("mouseover", () => {
+            noBtn.style.left = Math.random() * window.innerWidth + "px";
+            noBtn.style.top = Math.random() * window.innerHeight + "px";
+        });
+    </script>
+
+</body>
+</html>
+<h1>Gerçekten benimle çıkmak mı istiyorsun? 😳</h1>
+<p>Bunu beklemiyordum...</p>
+
+<button onclick="location.href='sayfa3.html'">
+Evet, eminim ❤️
+</button>
+<h1>Peki ne zaman müsaitsin? 📅</h1>
+
+<label>Tarih:</label>
+<input type="date">
+
+<br><br>
+
+<label>Saat:</label>
+<input type="time">
+
+<br><br>
+
+<button onclick="location.href='sayfa4.html'">
+Devam Et
+</button>
+<h1>Canın ne yemek istiyor? 🍽️</h1>
+
+<div>
+  <img src="pizza.jpg" width="150">
+  <p>🍕 Pizza</p>
+</div>
+
+<div>
+  <img src="burger.jpg" width="150">
+  <p>🍔 Burger</p>
+</div>
+
+<div>
+  <img src="iskender.jpg" width="150">
+  <p>🥙 İskender</p>
+</div>
+
+<button onclick="location.href='sayfa5.html'">
+Seçtim
+</button>
+<h1>🥰 Evet dediğine çok sevindim!</h1>
+
+<p>
+Seni görmek için sabırsızlanıyorum.
+Hazır ol, seni o gün almaya geleceğim. ❤️
+</p>
+
+<h2>🌹 Güzel bir gün olacak 🌹</h2>  
